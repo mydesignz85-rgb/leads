@@ -1,0 +1,404 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Google Sheet Integration Settings — LeadPing</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="3a723cc49d2318a3===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'accent': '#D97706',
+        'success': '#1B5E3A',
+        'warning': '#B56100',
+        'light-primary': '#004526',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#1B5E3A',
+        'light-on-primary-container': '#92D5A8',
+        'light-secondary': '#904D00',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#FFEDE3',
+        'light-on-secondary-container': '#6E3900',
+        'light-tertiary': '#662731',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#823D47',
+        'light-on-tertiary-container': '#FFB2BA',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#F8FAF4',
+        'light-on-background': '#191C19',
+        'light-surface': '#F8FAF4',
+        'light-surface-dim': '#D8DBD5',
+        'light-surface-bright': '#F8FAF4',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F2F4EF',
+        'light-surface-container': '#ECEFE9',
+        'light-surface-container-high': '#E6E9E3',
+        'light-surface-container-highest': '#E1E3DE',
+        'light-on-surface': '#191C19',
+        'light-surface-variant': '#DCE5DB',
+        'light-on-surface-variant': '#404942',
+        'light-outline': '#707971',
+        'light-outline-variant': '#C0C9BF',
+        'light-inverse-surface': '#2E312E',
+        'light-inverse-on-surface': '#EFF2EC',
+        'light-inverse-primary': '#92D5A8',
+        'dark-primary': '#92D5A8',
+        'dark-on-primary': '#00391E',
+        'dark-primary-container': '#1B5E3A',
+        'dark-on-primary-container': '#92D5A8',
+        'dark-secondary': '#FFB77D',
+        'dark-on-secondary': '#4D2600',
+        'dark-secondary-container': '#D97707',
+        'dark-on-secondary-container': '#3C1C00',
+        'dark-tertiary': '#FFB2BA',
+        'dark-on-tertiary': '#571C26',
+        'dark-tertiary-container': '#823D47',
+        'dark-on-tertiary-container': '#FFB2BA',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#111411',
+        'dark-on-background': '#E1E3DE',
+        'dark-surface': '#111411',
+        'dark-surface-dim': '#111411',
+        'dark-surface-bright': '#363A36',
+        'dark-surface-container-lowest': '#0B0F0C',
+        'dark-surface-container-low': '#191C19',
+        'dark-surface-container': '#1D201D',
+        'dark-surface-container-high': '#272B27',
+        'dark-surface-container-highest': '#323632',
+        'dark-on-surface': '#E1E3DE',
+        'dark-surface-variant': '#404942',
+        'dark-on-surface-variant': '#C0C9BF',
+        'dark-outline': '#8A938A',
+        'dark-outline-variant': '#404942',
+        'dark-inverse-surface': '#E1E3DE',
+        'dark-inverse-on-surface': '#2E312E',
+        'dark-inverse-primary': '#296A45',
+      },
+      borderRadius: {
+        'sm': '2px',
+        'DEFAULT': '4px',
+        'md': '6px',
+        'lg': '8px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '48px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Outfit"', 'sans-serif'],
+        'headline': ['"Outfit"', 'sans-serif'],
+        'title': ['"Outfit"', 'sans-serif'],
+        'body': ['"Source Sans 3"', 'sans-serif'],
+        'label': ['"Source Sans 3"', 'sans-serif'],
+        'mono': ['"Fira Code"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['36px', { lineHeight: '42px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['24px', { lineHeight: '30px', letterSpacing: '-0.2px', fontWeight: '600' }],
+        'headline-md': ['20px', { lineHeight: '26px', letterSpacing: '-0.1px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '24px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '22px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '18px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '14px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'mono-md': ['13px', { lineHeight: '18px', fontWeight: '500' }],
+        'mono-sm': ['12px', { lineHeight: '16px', fontWeight: '400' }],
+      },
+      transitionDuration: {
+        'state-change': '100ms',
+        'surface-enter': '200ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+  <div class="min-h-screen flex flex-col">
+
+    <!-- App Header (Shell Parity with LeadReminderQueue) -->
+    <header class="bg-light-surface-container-lowest border-b border-light-outline-variant sticky top-0 z-20">
+      <div class="max-w-4xl mx-auto px-gutter-lg py-gutter-md flex items-center justify-between gap-gutter-md">
+        <div class="flex items-center gap-gutter-md">
+          <div class="w-8 h-8 rounded bg-light-primary text-light-on-primary flex items-center justify-center">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">notifications_active</span>
+          </div>
+          <div class="flex items-baseline gap-gutter-sm">
+            <span class="font-headline text-title-lg text-light-on-surface" data-design-text-token="title-lg">LeadPing</span>
+            <span class="font-mono text-mono-sm text-light-on-surface-variant" data-design-text-token="mono-sm">Sheet Watcher</span>
+          </div>
+        </div>
+
+        <nav aria-label="Primary" class="flex items-center gap-gutter-sm">
+          <a href="../lead-reminder-queue/LeadReminderQueue.html" class="inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-sm rounded bg-light-surface-container-lowest text-light-on-surface font-label text-label-lg border border-light-outline-variant hover:bg-light-surface-container-low transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_back</span>
+            <span data-design-text-token="label-lg">Back to Queue</span>
+          </a>
+          <!-- COMPONENT: button-primary -->
+          <button id="save-settings-btn" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" type="button" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-md py-gutter-sm rounded bg-light-primary text-light-on-primary font-label text-label-lg border border-light-primary hover:bg-light-primary-container transition-colors duration-state-change ease-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary focus-visible:ring-offset-2">
+            <span data-design-text-token="label-lg">Save Settings</span>
+          </button>
+        </nav>
+      </div>
+    </header>
+
+    <!-- Main Settings Content -->
+    <main class="flex-1 max-w-4xl w-full mx-auto px-gutter-lg py-gutter-xl flex flex-col gap-gutter-xl">
+
+      <!-- Page Heading -->
+      <section class="flex flex-wrap items-end justify-between gap-gutter-md">
+        <div class="flex flex-col gap-gutter-xs">
+          <h1 class="font-display text-display-lg text-light-on-surface text-balance" data-design-text-token="display-lg">Google Sheet Integration</h1>
+          <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">
+            Configure the shared spreadsheet LeadPing watches, how columns map to lead cards, and when WhatsApp or SMS reminders fire.
+          </p>
+        </div>
+        <span id="connection-badge" data-component-id="badge-success" data-component-type="badge" data-component-variant="success" role="status" class="inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded-full bg-light-surface-variant text-light-primary font-label text-label-sm shrink-0">
+          <span class="material-symbols-outlined text-label-md" aria-hidden="true">check_circle</span>
+          <span data-design-text-token="label-sm">Connected · Polling 60s</span>
+        </span>
+      </section>
+
+      <!-- Section 1: Connected Spreadsheet -->
+      <section class="bg-light-surface-container-lowest border border-light-outline-variant rounded p-gutter-lg flex flex-col gap-gutter-md">
+        <header class="flex flex-col gap-gutter-xs pb-gutter-sm border-b border-light-outline-variant">
+          <h2 class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">1. Connected Spreadsheet</h2>
+          <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">
+            Paste the Google Sheet URL shared with your LeadPing service account (`watcher@leadping.app`).
+          </p>
+        </header>
+
+        <div class="flex flex-col gap-gutter-md">
+          <div class="flex flex-col gap-gutter-xs">
+            <label for="sheet-url-input" class="font-label text-label-md text-light-on-surface" data-design-text-token="label-md">Google Sheet URL</label>
+            <div class="flex flex-wrap sm:flex-nowrap items-center gap-gutter-sm">
+              <input id="sheet-url-input" type="url" value="https://docs.google.com/spreadsheets/d/1AYlMxnrqbTdu0DfSevDipjYvlZMuA72gak5rDRS461w/edit?gid=0#gid=0" class="flex-1 w-full bg-light-surface-container-low border border-light-outline-variant rounded px-gutter-md py-gutter-sm font-mono text-mono-sm text-light-on-surface focus:outline-none focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+              <button id="verify-sheet-btn" type="button" class="inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-sm rounded bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant font-label text-label-lg hover:bg-light-surface-container-low transition-colors duration-state-change shrink-0">
+                <span class="material-symbols-outlined text-title-md text-light-primary" aria-hidden="true">verified</span>
+                <span data-design-text-token="label-lg">Verify Access</span>
+              </button>
+            </div>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-gutter-md">
+            <div class="flex flex-col gap-gutter-xs">
+              <label for="sheet-tab-select" class="font-label text-label-md text-light-on-surface" data-design-text-token="label-md">Worksheet Tab</label>
+              <select id="sheet-tab-select" class="w-full bg-light-surface-container-low border border-light-outline-variant rounded px-gutter-md py-gutter-sm font-body text-body-md text-light-on-surface focus:outline-none focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+                <option selected>Sales Leads Q1 (gid=0)</option>
+                <option>Archived Leads (gid=1042)</option>
+                <option>Broker Referrals (gid=2291)</option>
+              </select>
+            </div>
+
+            <div class="flex flex-col gap-gutter-xs">
+              <label for="poll-interval-select" class="font-label text-label-md text-light-on-surface" data-design-text-token="label-md">Sync Frequency</label>
+              <select id="poll-interval-select" class="w-full bg-light-surface-container-low border border-light-outline-variant rounded px-gutter-md py-gutter-sm font-body text-body-md text-light-on-surface focus:outline-none focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+                <option selected>Every 60 seconds (Recommended)</option>
+                <option>Every 5 minutes</option>
+                <option>Instant via Apps Script Webhook</option>
+              </select>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Section 2: Column Mapping -->
+      <section class="bg-light-surface-container-lowest border border-light-outline-variant rounded p-gutter-lg flex flex-col gap-gutter-md">
+        <header class="flex items-center justify-between gap-gutter-md pb-gutter-sm border-b border-light-outline-variant">
+          <div class="flex flex-col gap-gutter-xs">
+            <h2 class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">2. Column Mapping</h2>
+            <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">
+              Match your spreadsheet columns to LeadPing reminder fields.
+            </p>
+          </div>
+          <span class="font-mono text-mono-sm text-light-on-surface-variant" data-design-text-token="mono-sm">Header Row: 1</span>
+        </header>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-gutter-md">
+          <div class="flex flex-col gap-gutter-xs">
+            <label for="map-name" class="font-label text-label-md text-light-on-surface" data-design-text-token="label-md">Lead Name</label>
+            <select id="map-name" class="w-full bg-light-surface-container-low border border-light-outline-variant rounded px-gutter-md py-gutter-sm font-mono text-mono-sm text-light-on-surface">
+              <option selected>Col A — Buyer Name</option>
+              <option>Col B — Phone</option>
+              <option>Col C — Property</option>
+            </select>
+          </div>
+
+          <div class="flex flex-col gap-gutter-xs">
+            <label for="map-phone" class="font-label text-label-md text-light-on-surface" data-design-text-token="label-md">Phone Number</label>
+            <select id="map-phone" class="w-full bg-light-surface-container-low border border-light-outline-variant rounded px-gutter-md py-gutter-sm font-mono text-mono-sm text-light-on-surface">
+              <option>Col A — Buyer Name</option>
+              <option selected>Col B — Phone</option>
+              <option>Col C — Property</option>
+            </select>
+          </div>
+
+          <div class="flex flex-col gap-gutter-xs">
+            <label for="map-property" class="font-label text-label-md text-light-on-surface" data-design-text-token="label-md">Inquiry / Property</label>
+            <select id="map-property" class="w-full bg-light-surface-container-low border border-light-outline-variant rounded px-gutter-md py-gutter-sm font-mono text-mono-sm text-light-on-surface">
+              <option selected>Col C — Property</option>
+              <option>Col D — Budget</option>
+              <option>Col E — Source</option>
+            </select>
+          </div>
+
+          <div class="flex flex-col gap-gutter-xs">
+            <label for="map-budget" class="font-label text-label-md text-light-on-surface" data-design-text-token="label-md">Budget / Value</label>
+            <select id="map-budget" class="w-full bg-light-surface-container-low border border-light-outline-variant rounded px-gutter-md py-gutter-sm font-mono text-mono-sm text-light-on-surface">
+              <option>Col C — Property</option>
+              <option selected>Col D — Budget</option>
+              <option>Col E — Source</option>
+            </select>
+          </div>
+        </div>
+      </section>
+
+      <!-- Section 3: WhatsApp & SMS Reminder Rules -->
+      <section class="bg-light-surface-container-lowest border border-light-outline-variant rounded p-gutter-lg flex flex-col gap-gutter-md">
+        <header class="flex flex-col gap-gutter-xs pb-gutter-sm border-b border-light-outline-variant">
+          <h2 class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">3. WhatsApp &amp; SMS Reminder Rules</h2>
+          <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">
+            Control where alerts are sent when a new row is detected and when overdue nudges repeat.
+          </p>
+        </header>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-gutter-md">
+          <div class="flex flex-col gap-gutter-xs">
+            <label for="whatsapp-number" class="font-label text-label-md text-light-on-surface" data-design-text-token="label-md">Recipient WhatsApp Number</label>
+            <input id="whatsapp-number" type="tel" value="+1 (415) 555-0194" class="w-full bg-light-surface-container-low border border-light-outline-variant rounded px-gutter-md py-gutter-sm font-mono text-mono-sm text-light-on-surface tabular-nums focus:outline-none focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+          </div>
+
+          <div class="flex flex-col gap-gutter-xs">
+            <label for="escalation-delay" class="font-label text-label-md text-light-on-surface" data-design-text-token="label-md">Overdue Escalation Nudge</label>
+            <select id="escalation-delay" class="w-full bg-light-surface-container-low border border-light-outline-variant rounded px-gutter-md py-gutter-sm font-body text-body-md text-light-on-surface">
+              <option selected>Re-ping after 15 minutes if not Done</option>
+              <option>Re-ping after 30 minutes if not Done</option>
+              <option>Send once only (no repeat nudge)</option>
+            </select>
+          </div>
+        </div>
+
+        <label class="flex items-center justify-between gap-gutter-md p-gutter-md bg-light-surface-container-low border border-light-outline-variant rounded cursor-pointer">
+          <div class="flex flex-col gap-gutter-xs">
+            <span class="font-label text-label-lg text-light-on-surface" data-design-text-token="label-lg">Automatic SMS Fallback</span>
+            <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">
+              If WhatsApp delivery fails or is unread after 2 minutes, send an SMS to the same number.
+            </span>
+          </div>
+          <input type="checkbox" checked class="w-5 h-5 rounded border-light-outline text-light-primary focus:ring-light-primary">
+        </label>
+
+        <div class="flex flex-col gap-gutter-xs">
+          <label for="alert-template" class="font-label text-label-md text-light-on-surface" data-design-text-token="label-md">Alert Message Template</label>
+          <textarea id="alert-template" rows="2" class="w-full bg-light-surface-container-low border border-light-outline-variant rounded px-gutter-md py-gutter-sm font-mono text-mono-sm text-light-on-surface focus:outline-none focus:border-light-primary focus:ring-1 focus:ring-light-primary">New lead in Sales Leads Q1 (Row #{{row}}): {{name}} · {{property}} ({{budget}}) · {{phone}}. Reply DONE once contacted.</textarea>
+        </div>
+      </section>
+
+      <!-- Section 4: Danger Zone (Isolated at bottom) -->
+      <section class="bg-light-surface-container-lowest border border-light-error/40 rounded p-gutter-lg flex flex-wrap items-center justify-between gap-gutter-md">
+        <div class="flex flex-col gap-gutter-xs">
+          <h2 class="font-headline text-title-lg text-light-error" data-design-text-token="title-lg">Pause or Disconnect Sheet</h2>
+          <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">
+            Stop watching this Google Sheet for new leads. Existing queue history will be preserved.
+          </p>
+        </div>
+        <div class="flex items-center gap-gutter-sm">
+          <button id="pause-watcher-btn" type="button" class="px-gutter-md py-gutter-sm rounded bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant font-label text-label-md hover:bg-light-surface-container-low transition-colors duration-state-change">
+            <span data-design-text-token="label-md">Pause Watcher</span>
+          </button>
+          <button type="button" class="px-gutter-md py-gutter-sm rounded bg-light-error text-light-on-error border border-light-error font-label text-label-md hover:opacity-90 transition-opacity duration-state-change">
+            <span data-design-text-token="label-md">Disconnect Sheet</span>
+          </button>
+        </div>
+      </section>
+
+    </main>
+  </div>
+
+  <script>
+    (function () {
+      const saveBtn = document.getElementById('save-settings-btn');
+      const verifyBtn = document.getElementById('verify-sheet-btn');
+      const pauseBtn = document.getElementById('pause-watcher-btn');
+      const connBadge = document.getElementById('connection-badge');
+
+      saveBtn.addEventListener('click', () => {
+        const span = saveBtn.querySelector('[data-design-text-token]');
+        span.textContent = 'Settings Saved';
+        setTimeout(() => { span.textContent = 'Save Settings'; }, 1800);
+      });
+
+      verifyBtn.addEventListener('click', () => {
+        const span = verifyBtn.querySelector('[data-design-text-token]');
+        span.textContent = 'Access Verified';
+        setTimeout(() => { span.textContent = 'Verify Access'; }, 1800);
+      });
+
+      let paused = false;
+      pauseBtn.addEventListener('click', () => {
+        paused = !paused;
+        const pSpan = pauseBtn.querySelector('[data-design-text-token]');
+        const bSpan = connBadge.querySelector('[data-design-text-token]');
+        if (paused) {
+          pSpan.textContent = 'Resume Watcher';
+          bSpan.textContent = 'Watcher Paused';
+          connBadge.className = 'inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded-full bg-light-secondary-container text-light-on-secondary-container font-label text-label-sm shrink-0';
+        } else {
+          pSpan.textContent = 'Pause Watcher';
+          bSpan.textContent = 'Connected · Polling 60s';
+          connBadge.className = 'inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded-full bg-light-surface-variant text-light-primary font-label text-label-sm shrink-0';
+        }
+      });
+    })();
+  </script>
+
+
+</body></html>

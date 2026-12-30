@@ -1,0 +1,6 @@
+{
+  "name": "LeadPing — Sheet Watcher",
+  "description": "Configure Google Sheet integrations, column mapping, and WhatsApp or SMS lead reminder rules with a live lead follow-up queue.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
